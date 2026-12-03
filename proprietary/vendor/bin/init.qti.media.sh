@@ -136,27 +136,19 @@ case "$target" in
                     setprop vendor.media.target_variant "_diwali_v1"
                 fi
 
-                if [ $build_codename -le "13" ]; then
-                    setprop vendor.netflix.bsp_rev "Q7450-35705-1"
-                fi
+                setprop vendor.netflix.bsp_rev "Q7450-35705-1"
                 ;;
             591)
                 setprop vendor.media.target_variant "_ukee"
-                if [ $build_codename -le "13" ]; then
-                    setprop vendor.netflix.bsp_rev "Q8450-34634-1"
-                fi
+                setprop vendor.netflix.bsp_rev "Q8450-34634-1"
                 ;;
             530|531|540)
                 setprop vendor.media.target_variant "_cape"
-                if [ $build_codename -le "13" ]; then
-                    setprop vendor.netflix.bsp_rev "Q8450-34634-1"
-                fi
+                setprop vendor.netflix.bsp_rev "Q8450-34634-1"
                 ;;
             *)
                 setprop vendor.media.target_variant "_taro"
-                if [ $build_codename -le "13" ]; then
-                    setprop vendor.netflix.bsp_rev "Q8450-34634-1"
-                fi
+                setprop vendor.netflix.bsp_rev "Q8450-34634-1"
                 ;;
         esac
         ;;
