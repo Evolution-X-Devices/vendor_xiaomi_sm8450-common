@@ -234,7 +234,7 @@
     </Decoders>
     <Encoders>
         <!-- C2 encoders -->
-        <MediaCodec name="c2.qti.avc.encoder" type="video/avc">
+        <MediaCodec name="c2.qti.avc.encoder" rank="9999" type="video/avc">
             <Alias name="OMX.qcom.video.encoder.avc"/>
             <Limit name="size" min="128x128" max="4096x4096" />
             <Limit name="alignment" value="2x2" />
@@ -252,7 +252,7 @@
             <Limit name="performance-point-1920x1080" value="240" />
             <Limit name="performance-point-3840x2160" value="60" />
         </MediaCodec>
-        <MediaCodec name="c2.qti.hevc.encoder" type="video/hevc">
+        <MediaCodec name="c2.qti.hevc.encoder" rank="9999" type="video/hevc">
             <Alias name="OMX.qcom.video.encoder.hevc"/>
             <Limit name="size" min="128x128" max="4096x4096" />
             <Limit name="alignment" value="2x2" />
