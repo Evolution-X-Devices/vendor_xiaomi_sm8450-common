@@ -116,6 +116,7 @@
             <Limit name="frame-rate" range="1-482" />
             <Limit name="concurrent-instances" max="16" />
             <Feature name="adaptive-playback" />
+            <Feature name="dynamic-color-aspects" />
             <Feature name="can-swap-width-height" required="true" />
             <Limit name="performance-point-4096x2176" value="30" />
             <Limit name="performance-point-3840x2160" value="60" />
@@ -133,6 +134,7 @@
             <Limit name="frame-rate" range="1-482" />
             <Limit name="concurrent-instances" max="16" />
             <Feature name="adaptive-playback" />
+            <Feature name="dynamic-color-aspects" />
             <Feature name="low-latency" />
             <Feature name="can-swap-width-height" required="true" />
             <Limit name="performance-point-4096x2176" value="30" />
@@ -150,6 +152,7 @@
             <Limit name="bitrate" range="1-40000000" />
             <Limit name="frame-rate" range="1-60" />
             <Feature name="adaptive-playback" />
+            <Feature name="dynamic-color-aspects" />
             <Feature name="secure-playback" required="true" />
             <Feature name="low-latency" />
             <Feature name="can-swap-width-height" required="true" />
@@ -167,6 +170,7 @@
             <Limit name="bitrate" range="1-100000000" />
             <Limit name="frame-rate" range="1-482" />
             <Feature name="adaptive-playback" />
+            <Feature name="dynamic-color-aspects" />
             <Feature name="can-swap-width-height" required="true" />
             <Limit name="concurrent-instances" max="16" />
             <Limit name="performance-point-4096x2176" value="30" />
@@ -184,6 +188,7 @@
             <Limit name="bitrate" range="1-70000000" />
             <Limit name="frame-rate" range="1-482" />
             <Feature name="adaptive-playback" />
+            <Feature name="dynamic-color-aspects" />
             <Feature name="low-latency" />
             <Feature name="can-swap-width-height" required="true" />
             <Limit name="concurrent-instances" max="16" />
@@ -202,6 +207,7 @@
             <Limit name="bitrate" range="1-40000000" />
             <Limit name="frame-rate" range="1-60" />
             <Feature name="adaptive-playback" />
+            <Feature name="dynamic-color-aspects" />
             <Feature name="secure-playback" required="true" />
             <Feature name="low-latency" />
             <Feature name="can-swap-width-height" required="true" />
@@ -219,6 +225,7 @@
             <Limit name="bitrate" range="1-100000000" />
             <Limit name="frame-rate" range="1-60" />
             <Feature name="adaptive-playback" />
+            <Feature name="dynamic-color-aspects" />
             <Feature name="can-swap-width-height" required="true" />
             <Limit name="concurrent-instances" max="6" />
             <Limit name="performance-point-4096x2176" value="30" />
@@ -234,6 +241,7 @@
             <Limit name="bitrate" range="1-30000000" />
             <Limit name="frame-rate" range="1-60" />
             <Feature name="adaptive-playback" />
+            <Feature name="dynamic-color-aspects" />
             <Feature name="low-latency" />
             <Feature name="can-swap-width-height" required="true" />
             <Limit name="concurrent-instances" max="6" />
@@ -250,6 +258,7 @@
             <Limit name="bitrate" range="1-40000000" />
             <Limit name="frame-rate" range="1-60" />
             <Feature name="adaptive-playback" />
+            <Feature name="dynamic-color-aspects" />
             <Feature name="secure-playback" required="true" />
             <Feature name="low-latency" />
             <Feature name="can-swap-width-height" required="true" />
